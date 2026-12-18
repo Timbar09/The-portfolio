@@ -18,7 +18,9 @@ const Logo = ({ className = "logo__header" }) => {
       onClick={isMobile ? toggleMenu : undefined}
     >
       {({ isActive }) => (
-        <>
+        <span
+          className={`logo__container ${isActive ? "" : "logo__container--inactive"}`}
+        >
           <span className="logo__curly-brace logo__curly-brace--left">
             {"{"}
           </span>{" "}
@@ -42,7 +44,7 @@ const Logo = ({ className = "logo__header" }) => {
               Go to homepage
             </Tooltip>
           )}
-        </>
+        </span>
       )}
     </NavLink>
   );
