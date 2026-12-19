@@ -1,17 +1,19 @@
+import { lazy, Suspense } from "react";
 import { Routes, Route, useLocation } from "react-router";
 import { AnimatePresence } from "framer-motion";
 
-import { AppProviders } from "../context";
 import Layout from "../layout";
 import Overlay from "./Overlay";
-import HomePage from "../pages/Home";
-import AboutPage from "../pages/About";
-import Contact from "../pages/Contact";
 import NotFoundPage from "./NotFoundPage";
 import ErrorBoundary from "./ErrorBoundary";
-import PortfolioPage from "../pages/Portfolio";
 
+import { AppProviders } from "../context";
 export { MenuContext, ProjectModalContext, ThemeContext } from "../context";
+
+const HomePage = lazy(() => import("../pages/Home"));
+const AboutPage = lazy(() => import("../pages/About"));
+const Contact = lazy(() => import("../pages/Contact"));
+const PortfolioPage = lazy(() => import("../pages/Portfolio"));
 
 const App = () => {
   const location = useLocation();
@@ -25,10 +27,38 @@ const App = () => {
           <AnimatePresence mode="wait">
             <Routes key={location.pathname} location={location}>
               <Route path="/" element={<Layout />}>
-                <Route index element={<HomePage />} />
-                <Route path="/portfolio" element={<PortfolioPage />} />
-                <Route path="/about" element={<AboutPage />} />
-                <Route path="/contact" element={<Contact />} />
+                <Route
+                  index
+                  element={
+                    <Suspense fallback={null}>
+                      <HomePage />
+                    </Suspense>
+                  }
+                />
+                <Route
+                  path="/portfolio"
+                  element={
+                    <Suspense fallback={null}>
+                      <PortfolioPage />
+                    </Suspense>
+                  }
+                />
+                <Route
+                  path="/about"
+                  element={
+                    <Suspense fallback={null}>
+                      <AboutPage />
+                    </Suspense>
+                  }
+                />
+                <Route
+                  path="/contact"
+                  element={
+                    <Suspense fallback={null}>
+                      <Contact />
+                    </Suspense>
+                  }
+                />
                 <Route path="*" element={<NotFoundPage />} />
               </Route>
             </Routes>

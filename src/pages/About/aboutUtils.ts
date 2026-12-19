@@ -1,6 +1,11 @@
+export interface Quote {
+  content: string;
+  author: string;
+}
+
 export const displayQuote = (
-  quotes: string[],
-  setQuote: (quote: string) => void,
+  quotes: Quote[],
+  setQuote: (quote: Quote) => void,
 ) => {
   try {
     const randomIndex = Math.floor(Math.random() * quotes.length);
