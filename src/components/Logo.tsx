@@ -11,7 +11,7 @@ export interface LogoProps {
 }
 
 const Logo = ({ className = "logo__header" }: LogoProps) => {
-  const { toggleMenu } = useMenu();
+  const { closeMenu } = useMenu();
   const isMobile = useMediaQuery({ breakpoint: "sm", direction: "down" });
 
   return (
@@ -19,7 +19,7 @@ const Logo = ({ className = "logo__header" }: LogoProps) => {
       to="/"
       className={`logo ${className}`}
       aria-label="Go to homepage"
-      onClick={isMobile ? toggleMenu : undefined}
+      onClick={isMobile ? closeMenu : undefined}
     >
       {({ isActive }) => (
         <span

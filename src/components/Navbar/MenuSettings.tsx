@@ -3,7 +3,8 @@ import { motion, AnimatePresence } from "framer-motion";
 
 import ThemeToggle from "./ThemeToggle";
 
-import { IoSettingsOutline as SettingsIcon } from "react-icons/io5";
+import { IoSettingsOutline as SettingsClosedIcon } from "react-icons/io5";
+import { IoSettingsSharp as SettingsOpenIcon } from "react-icons/io5";
 import Tooltip from "../Tooltip";
 
 const MenuSettings = () => {
@@ -28,7 +29,7 @@ const MenuSettings = () => {
         }`}
         onClick={togglePopup}
       >
-        <SettingsIcon />
+        {isPopupOpen ? <SettingsOpenIcon /> : <SettingsClosedIcon />}
       </button>
 
       <AnimatePresence>

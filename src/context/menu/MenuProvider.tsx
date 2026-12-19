@@ -9,9 +9,13 @@ export const MenuProvider = ({ children }: { children: ReactNode }) => {
     setIsMenuOpen((isOpen) => !isOpen);
   }, []);
 
+  const closeMenu = useCallback(() => {
+    setIsMenuOpen(false);
+  }, []);
+
   const value = useMemo(
-    () => ({ isMenuOpen, toggleMenu }),
-    [isMenuOpen, toggleMenu],
+    () => ({ isMenuOpen, toggleMenu, closeMenu }),
+    [isMenuOpen, toggleMenu, closeMenu],
   );
 
   return <MenuContext.Provider value={value}>{children}</MenuContext.Provider>;

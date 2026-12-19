@@ -3,6 +3,7 @@ import { createContext, useContext } from "react";
 export interface MenuContextValue {
   isMenuOpen: boolean;
   toggleMenu: () => void;
+  closeMenu: () => void;
 }
 
 export const MenuContext = createContext<MenuContextValue | undefined>(
