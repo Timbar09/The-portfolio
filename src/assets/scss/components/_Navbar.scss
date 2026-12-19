@@ -90,8 +90,11 @@
           scale: 1;
 
           span {
-            text-shadow: -1px -1px 0 var(--bg-200), 1px -1px 0 var(--bg-200),
-              -1px 1px 0 var(--bg-200), 1px 1px 0 var(--bg-200);
+            text-shadow:
+              -1px -1px 0 var(--bg-200),
+              1px -1px 0 var(--bg-200),
+              -1px 1px 0 var(--bg-200),
+              1px 1px 0 var(--bg-200);
           }
         }
       }
@@ -109,7 +112,9 @@
       &__button {
         font-size: 1.75em;
         color: inherit;
-        transition: color 150ms ease-in-out, rotate 300ms ease-in-out;
+        transition:
+          color 150ms ease-in-out,
+          rotate 300ms ease-in-out;
 
         &:hover,
         &:focus-visible {
@@ -148,7 +153,9 @@
         font-size: 1.25rem;
         font-weight: 500;
         letter-spacing: 1.5px;
-        transition: color 100ms ease-in-out, background-color 100ms ease-in-out;
+        transition:
+          color 100ms ease-in-out,
+          background-color 100ms ease-in-out;
 
         &:hover {
           color: var(--text-100);
@@ -172,7 +179,9 @@
       &__menu {
         &-toggle {
           &--stroke {
-            transition: opacity 0ms 100ms ease-in-out, top 100ms ease-in-out,
+            transition:
+              opacity 0ms 100ms ease-in-out,
+              top 100ms ease-in-out,
               rotate 100ms 200ms ease-in-out;
 
             &-top {
@@ -199,8 +208,10 @@
       &__menu {
         &-toggle {
           &--stroke {
-            transition: opacity 100ms 100ms ease-in-out,
-              top 100ms 300ms ease-in-out, rotate 100ms ease-in-out;
+            transition:
+              opacity 100ms 100ms ease-in-out,
+              top 100ms 300ms ease-in-out,
+              rotate 100ms ease-in-out;
 
             &-top {
               top: 0;
@@ -221,12 +232,13 @@
     }
   }
 
-  &__theme-toggle {
+  &__themeToggle {
     padding: 0;
     font-size: 0.675rem;
+    font-weight: 600;
     position: relative;
     border: solid 0.15rem var(--bg-300);
-    border-radius: var(--radius-pill);
+    border-radius: var(--radius-200);
     background-color: var(--bg-300);
     outline: solid 0.1rem transparent;
     cursor: pointer;
@@ -252,7 +264,7 @@
       padding: 0.25rem 0.5rem;
       top: 0;
       left: 0;
-      border-radius: 1rem;
+      border-radius: var(--radius-200);
       color: var(--text-300);
       background-color: var(--bg-100);
       box-shadow: 0px 0px 5px 0px hsla(0, 0%, 100%, 0.15);

@@ -7,13 +7,13 @@ const ThemeToggle = () => {
   const { theme, toggleTheme } = useTheme();
 
   return (
-    <button className="nav__theme-toggle" onClick={toggleTheme}>
+    <button className="nav__themeToggle" onClick={toggleTheme}>
       <span className="light">Dark</span>
 
       <span className="dark">Light</span>
 
       <span
-        className={`nav__theme-toggle--slider flex flex-ai-c gap-1 ${theme}mode`}
+        className={`nav__themeToggle--slider flex flex-ai-c gap-1 ${theme}mode`}
       >
         {theme === "light" ? <LightModeIcon /> : <DarkModeIcon />}
         <span>{theme === "light" ? "Light" : "Dark"}</span>
