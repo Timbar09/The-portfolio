@@ -4,7 +4,7 @@ import {
   type Dispatch,
   type SetStateAction,
 } from "react";
-import GitHubCalendar, { type Year } from "react-github-calendar";
+import { GitHubCalendar, type Year } from "react-github-calendar";
 
 import { useTheme } from "../../context/theme";
 
