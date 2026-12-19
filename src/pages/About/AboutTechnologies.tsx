@@ -56,7 +56,7 @@ const RenderTechItems = ({ data, activeTab }: RenderTechItemsProps) => {
 
 const AboutTechnologies = () => {
   const [activeTab, setActiveTab] = useState("all");
-  const theme = useTheme();
+  const { theme } = useTheme();
 
   const techData = getTechData(theme);
 

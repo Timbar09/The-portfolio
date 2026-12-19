@@ -32,8 +32,9 @@ import {
   SiLunacy as LunacyIcon,
   SiYarn as YarnIcon,
 } from "react-icons/si";
+import type { Theme } from "../../context/theme";
 
-const getTechData = (theme) => {
+const getTechData = (theme: Theme) => {
   return [
     {
       id: 1,
