@@ -30,7 +30,7 @@ const AboutSoftSkills = () => {
             variant="highlighted"
           />
           :
-          <Tooltip isLink styles={{ fontSize: "0.5em", maxWidth: "20rem" }}>
+          <Tooltip isLink styles={{ fontSize: "0.5em" }}>
             Visit Microverse website
           </Tooltip>
         </span>
@@ -46,12 +46,12 @@ const AboutSoftSkills = () => {
             duration={1.5}
             delay={index * 0.2}
           >
-            <h4 className="flex flex-ai-c gap-1">
+            <h4 className="flex flex-ai-c gap-1 page__text-3">
               {icons[skill.title.toLowerCase()]}
               {skill.title}
             </h4>
 
-            <p>{skill.description}</p>
+            <p className="page__text-2">{skill.description}</p>
           </AnimatedComponent>
         ))}
       </ul>

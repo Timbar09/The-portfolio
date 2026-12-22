@@ -46,14 +46,16 @@ const AboutBioInfo = () => {
           />
 
           <div className="about__bio--info__contact">
-            <div className="about__bio--info__contact--content p-2">
-              <p className="about__bio--info__contact--name">Miles Mosweu</p>
-              <p className="about__bio--info__contact--title">
-                Full Stack Developer
-              </p>
+            <div className="about__bio--info__contact--content p-2 flex flex-col flex-jc-sb gap-1">
+              <div>
+                <p className="about__bio--info__contact--name">Miles Mosweu</p>
+                <p className="about__bio--info__contact--title page__text-2">
+                  Full Stack Developer
+                </p>
 
-              <div className="about__bio--info__contact--socials grid grid-pi-c pt-1">
-                <SocialLinkTree />
+                <div className="about__bio--info__contact--socials grid grid-pi-c">
+                  <SocialLinkTree />
+                </div>
               </div>
 
               <div className="about__bio--info__contact--quote p-2">
@@ -62,6 +64,7 @@ const AboutBioInfo = () => {
 
                 <OpenQuotationIcon className="quotation quotation__open" />
                 <CloseQuotationIcon className="quotation quotation__close" />
+
                 <button
                   className="about__bio--info__contact--quote__button"
                   onClick={fetchQuote}

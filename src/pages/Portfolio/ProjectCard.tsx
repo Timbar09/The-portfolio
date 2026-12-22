@@ -29,62 +29,6 @@ interface ProjectCardProps {
   index: number;
 }
 
-const ProjectCardDummy = () => {
-  return (
-    <div className="portfolio__project--dummy flex flex-col" inert>
-      <div className="portfolio__project--top flex ai-s gap-2">
-        <div className="portfolio__project--logo grid">
-          <span className="portfolio__project--logo__image"></span>
-        </div>
-
-        <div className="portfolio__project--title">&nbsp;</div>
-      </div>
-    </div>
-  );
-};
-
-const ProjectCardTop = ({ project, logo, isActive }: ProjectCardTopProps) => {
-  return (
-    <div className="portfolio__project--top flex ai-s gap-2">
-      <div className="portfolio__project--logo grid">
-        <img
-          src={logo}
-          alt={project.title}
-          className="portfolio__project--logo__image"
-        />
-      </div>
-
-      <div className="portfolio__project--title flex flex-col gap-1">
-        <h3 className="portfolio__project--title__text">{project.title}</h3>
-
-        {isActive && (
-          <span className="portfolio__project--badge">{project.stackType}</span>
-        )}
-      </div>
-    </div>
-  );
-};
-
-const ProjectCardBottom = ({ project, isActive }: ProjectCardBottomProps) => {
-  return (
-    <div className="portfolio__project--bottom flex flex-col" inert={!isActive}>
-      <div className="portfolio__project--description__container grid">
-        <p className="portfolio__project--description">
-          {project.description.brief}
-        </p>
-      </div>
-
-      <div className="portfolio__project--tech grid" inert={!isActive}>
-        <ul className="portfolio__project--tech__list flex gap-1">
-          {project.tech.slice(0, 3).map((item, index) => (
-            <TechItem key={index} item={item} isCardHovered={true} />
-          ))}
-        </ul>
-      </div>
-    </div>
-  );
-};
-
 const ProjectCard = ({ project, index }: ProjectCardProps) => {
   const { toggleProjectModal, setSelectedProject } = useProjectModal();
   const timeoutRef = useRef<number | null>(null);
@@ -161,7 +105,7 @@ const ProjectCard = ({ project, index }: ProjectCardProps) => {
               onBlur={() => setActiveCard(-1)}
             />
           ) : (
-            <span className="portfolio__project--badge">
+            <span className="portfolio__project--badge page__text-1">
               {project.stackType}
             </span>
           )}
@@ -170,6 +114,69 @@ const ProjectCard = ({ project, index }: ProjectCardProps) => {
         <ProjectCardBottom project={project} isActive={isActive} />
       </div>
     </li>
+  );
+};
+
+const ProjectCardDummy = () => {
+  return (
+    <div className="portfolio__project--dummy flex flex-col" inert>
+      <div className="portfolio__project--top flex ai-s gap-2">
+        <div className="portfolio__project--logo grid">
+          <span className="portfolio__project--logo__image"></span>
+        </div>
+
+        <div className="portfolio__project--title">&nbsp;</div>
+      </div>
+    </div>
+  );
+};
+
+const ProjectCardTop = ({ project, logo, isActive }: ProjectCardTopProps) => {
+  return (
+    <div className="portfolio__project--top flex ai-s gap-2">
+      <div className="portfolio__project--logo grid">
+        <img
+          src={logo}
+          alt={project.title}
+          className="portfolio__project--logo__image"
+        />
+      </div>
+
+      <div className="portfolio__project--title flex flex-col gap-1">
+        <h3 className="portfolio__project--title__text page__text-3">
+          {project.title}
+        </h3>
+
+        {isActive && (
+          <span className="portfolio__project--badge page__text-1">
+            {project.stackType}
+          </span>
+        )}
+      </div>
+    </div>
+  );
+};
+
+const ProjectCardBottom = ({ project, isActive }: ProjectCardBottomProps) => {
+  return (
+    <div className="portfolio__project--bottom flex flex-col" inert={!isActive}>
+      <div className="portfolio__project--description__container grid">
+        <p
+          className="portfolio__project--description page__text-2"
+          aria-hidden={!isActive}
+        >
+          {project.description.brief}
+        </p>
+      </div>
+
+      <div className="portfolio__project--tech grid" inert={!isActive}>
+        <ul className="portfolio__project--tech__list flex gap-1">
+          {project.tech.slice(0, 3).map((item, index) => (
+            <TechItem key={index} item={item} isCardHovered={true} />
+          ))}
+        </ul>
+      </div>
+    </div>
   );
 };
 

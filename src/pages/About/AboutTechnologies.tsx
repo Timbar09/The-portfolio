@@ -44,7 +44,7 @@ const RenderTechItems = ({ data, activeTab }: RenderTechItemsProps) => {
             <div className="about__tech--list__item--content p-1 flex gap-1 flex-ai-c">
               {item.icon}
 
-              <h4>{item.name}</h4>
+              <h4 className="page__text-2">{item.name}</h4>
             </div>
 
             <Tooltip>{item.description}</Tooltip>

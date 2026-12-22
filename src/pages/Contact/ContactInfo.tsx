@@ -34,12 +34,12 @@ const InfoItemText = ({ title, description }: InfoItemTextProps) => {
 
   return (
     <div className="contact__info--text flex flex-col gap-1">
-      <h3 className="contact__info--title">{title}</h3>
+      <h3 className="contact__info--title page__text-3">{title}</h3>
 
       {link ? (
         <a
           href={link.href}
-          className="contact__info--description__link link link__default relative"
+          className="contact__info--description__link link link__default page__text-2 relative"
           rel="noopener noreferrer"
         >
           {icon && icon}
@@ -49,7 +49,7 @@ const InfoItemText = ({ title, description }: InfoItemTextProps) => {
           <Tooltip isLink>{link.tooltip}</Tooltip>
         </a>
       ) : (
-        <p className="contact__info--description m-0">
+        <p className="contact__info--description page__text-2 m-0">
           {icon && icon}
 
           {text}

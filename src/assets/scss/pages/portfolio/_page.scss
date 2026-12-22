@@ -12,15 +12,21 @@
 
   &__project {
     &--list {
-      grid-template-columns: repeat(auto-fit, minmax(23rem, 1fr));
       gap: var(--spacing, 1rem);
+      max-width: 30em;
+      margin: 0 auto;
+
+      @include breakpoint-up(md) {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: none;
+        margin: 0;
+      }
     }
 
     &--tech {
       &__item {
         gap: 0.25em;
         padding: 0.5em;
-        font-size: 0.75em;
         border: solid 0.125em var(--opaque-400);
         color: var(--bg-300);
         background-color: var(--text-300);

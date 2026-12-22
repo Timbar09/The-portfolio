@@ -10,6 +10,7 @@
 
   .react-activity-calendar {
     padding: 2rem;
+    font-size: clamp(0.8125rem, 1.75vw, 0.9125rem) !important;
     background-color: var(--bg-200);
     border-radius: var(--radius-300);
     border: solid 0.15em var(--bg-300);
@@ -18,16 +19,19 @@
   &--year {
     &__list {
       &--item__button {
-        color: var(--text-200);
-        background-color: var(--bg-400);
+        &.button {
+          color: var(--text-400);
+          background-color: var(--bg-400);
 
-        &:hover {
-          background-color: var(--bg-hover);
-        }
+          &:hover {
+            color: var(--text-100);
+            background-color: var(--bg-hover);
+          }
 
-        &.active {
-          background-color: var(--bg-active, var(--primary-100));
-          color: var(--bg-200);
+          &.active {
+            background-color: var(--bg-active, var(--primary-100));
+            color: var(--bg-200);
+          }
         }
       }
     }

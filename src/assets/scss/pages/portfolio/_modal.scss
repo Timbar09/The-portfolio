@@ -13,6 +13,8 @@
   }
 
   &--header {
+    z-index: 2;
+
     &__close-button {
       position: absolute;
       padding: 0;
@@ -31,9 +33,13 @@
 
     h2 {
       margin: 0;
+      font-size: clamp(1.25em, 3vw, 1.5em);
       font-weight: 300;
-      text-shadow: -1px -1px 0 var(--bg-200), 1px -1px 0 var(--bg-200),
-        -1px 1px 0 var(--bg-200), 1px 1px 0 var(--bg-200);
+      text-shadow:
+        -1px -1px 0 var(--bg-200),
+        1px -1px 0 var(--bg-200),
+        -1px 1px 0 var(--bg-200),
+        1px 1px 0 var(--bg-200);
     }
 
     &__button {
@@ -100,6 +106,7 @@
     }
 
     &__text {
+      padding: 1em 1em 7.5em;
       text-align: center;
       border-radius: var(--radius-300);
       background-color: var(--bg-100);
@@ -119,6 +126,10 @@
           "problem problem problem problem problem problem"
           "features features features features features features"
           "summary summary summary summary summary summary";
+      }
+
+      h3 {
+        font-size: clamp(0.975em, 2vw, 1.15em);
       }
 
       &--overview {

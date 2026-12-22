@@ -31,7 +31,7 @@ const AboutBio = () => {
         duration={1}
         delay={1}
       >
-        <div className="about__bio--description__text">
+        <div className="about__bio--description__text page__text-2">
           {bioParagraphs.map((paragraph, index) => (
             <p key={index}>{paragraph}</p>
           ))}

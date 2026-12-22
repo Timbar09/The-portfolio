@@ -88,7 +88,7 @@ const TechItem = ({ item, isCardHovered }: TechItemProps) => {
   };
 
   return (
-    <li className="portfolio__project--tech__item flex flex-ai-c">
+    <li className="portfolio__project--tech__item page__text-1 flex flex-ai-c">
       {techIcons[item] || <CodeIcon />}
       <span>{item}</span>
     </li>

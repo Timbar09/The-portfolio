@@ -43,10 +43,14 @@
     }
   }
 
+  &--title {
+    font-size: clamp(2.75rem, 6.5vw, 4.5rem);
+    font-weight: 500;
+  }
+
   &--description {
     max-width: 25em;
     margin: auto;
-    font-size: 1.15em;
 
     @include breakpoint-up(md) {
       margin: 0;
