@@ -8,16 +8,19 @@ import Tooltip from "./Tooltip";
 
 export interface LogoProps {
   className?: string;
+  interactive?: boolean;
 }
 
-const Logo = ({ className = "logo__header" }: LogoProps) => {
+const Logo = ({ className = "", interactive = true }: LogoProps) => {
   const { closeMenu } = useMenu();
   const isMobile = useMediaQuery({ breakpoint: "sm", direction: "down" });
+
+  const interactiveCN = interactive ? "" : " logo__notInteractive";
 
   return (
     <NavLink
       to="/"
-      className={`logo ${className}`}
+      className={`logo${interactiveCN} ${className}`}
       aria-label="Go to homepage"
       onClick={isMobile ? closeMenu : undefined}
     >
