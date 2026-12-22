@@ -6,30 +6,32 @@ interface CategorizedTabData {
   category: string;
 }
 
-export interface TabProps<T extends CategorizedTabData = CategorizedTabData> {
+interface TabButtonsProps<T extends CategorizedTabData> {
   tabData: T[];
   activeTab: string;
   setActiveTab?: (tab: string) => void;
 }
 
-interface TabContentProps<T extends CategorizedTabData> extends TabProps<T> {
+interface TabContentProps<T extends CategorizedTabData> {
+  tabData: T[];
+  activeTab: string;
   Component: ComponentType<{
     data: T[];
     activeTab: string;
   }>;
 }
 
-export const TabButtons = <T extends CategorizedTabData,>({
+export const TabButtons = <T extends CategorizedTabData>({
   tabData,
   activeTab,
   setActiveTab,
-}: TabProps<T>) => {
+}: TabButtonsProps<T>) => {
   return (
     <header className="tab__header">
       <ul className="tab__list flex">
         <li>
           <button
-            className={`tab__button py-1 ${
+            className={`tab__button py-1 page__text-2 ${
               activeTab === "all" ? "tab__button--active" : ""
             }`}
             onClick={() => setActiveTab && setActiveTab("all")}
@@ -44,7 +46,7 @@ export const TabButtons = <T extends CategorizedTabData,>({
           return (
             <li key={category}>
               <button
-                className={`tab__button py-1 ${
+                className={`tab__button py-1 page__text-2 ${
                   activeTab === category ? "tab__button--active" : ""
                 }`}
                 onClick={() => setActiveTab && setActiveTab(category)}
@@ -64,7 +66,7 @@ export const TabButtons = <T extends CategorizedTabData,>({
   );
 };
 
-export const TabContent = <T extends CategorizedTabData,>({
+export const TabContent = <T extends CategorizedTabData>({
   tabData,
   activeTab,
   Component,

@@ -65,7 +65,7 @@ const Navbar = () => {
         {isMobile ? <MenuList /> : <NavList />}
 
         {!isMobile && (
-          <div className="nav__theme-toggle--container">
+          <div className="nav__themeToggle--container">
             <ThemeToggle />
 
             <Tooltip>

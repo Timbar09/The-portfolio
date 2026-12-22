@@ -23,7 +23,7 @@ const PageBackgroundImage = ({ images, className, style }: ImgProps) => {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: 10, delay: 2 }}
-      className={`page-background-image p-2 ${className}`}
+      className={`page__backgroundImage p-2 ${className}`}
       style={styles}
     />
   );
