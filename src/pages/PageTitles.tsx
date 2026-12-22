@@ -131,7 +131,7 @@ export const PageSubtitle = ({
             />
 
             {linkData.tooltip && (
-              <Tooltip isLink styles={{ fontSize: "0.5em", maxWidth: "20rem" }}>
+              <Tooltip isLink styles={{ fontSize: "0.5em" }}>
                 {linkData.tooltip}
               </Tooltip>
             )}

@@ -19,7 +19,7 @@ const ProjectModalHeader = ({
   const codeInactiveLinkClass = project.code ? " " : " inactive ";
 
   return (
-    <header className="project__modal--header flex flex-jc-sb flex-wrap gap-2 py-2">
+    <header className="project__modal--header relative flex flex-jc-sb flex-wrap gap-2 py-2">
       <button
         className="project__modal--header__close-button grid"
         type="button"
@@ -43,7 +43,7 @@ const ProjectModalHeader = ({
 
           <Tooltip
             isLink={Boolean(project.live)}
-            styles={{ fontSize: "0.85rem", maxWidth: "15rem" }}
+            styles={{ fontSize: "0.85rem" }}
           >
             {project.live
               ? "Visit the live website"

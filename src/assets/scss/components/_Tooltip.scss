@@ -8,7 +8,6 @@
   align-items: center;
   gap: 0.25em;
   width: max-content;
-  max-width: 15em;
   font-weight: 400;
   text-align: center;
   border: solid 0.105em var(--opaque-100);
@@ -27,9 +26,8 @@
     content: "";
     position: absolute;
     top: -0.2875em;
-    left: var(--left, 50%);
-    right: var(--right, auto);
-    translate: var(--translate, -50% 0);
+    left: var(--pointer-left, 50%);
+    translate: -50% 0;
     rotate: 45deg;
     width: 0.5em;
     height: 0.5em;
@@ -43,6 +41,10 @@
     font-size: 0.675em;
     letter-spacing: normal;
     margin: 0;
+
+    &--wrap {
+      max-width: 23em;
+    }
   }
 
   &__icon {

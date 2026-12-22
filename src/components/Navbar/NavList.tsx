@@ -18,7 +18,7 @@ const NavContent = () => {
                 {isActive ? (
                   <Tooltip>You are on this page</Tooltip>
                 ) : (
-                  <Tooltip isLink>Go to {link.name} page</Tooltip>
+                  <Tooltip isLink>{link.tooltip}</Tooltip>
                 )}
               </>
             )}

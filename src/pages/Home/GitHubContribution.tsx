@@ -10,6 +10,7 @@ import { useTheme } from "../../context/theme";
 
 import { AnimatedComponent } from "../../components/Animations";
 import { PageSubtitle } from "../PageTitles";
+import Tooltip from "../../components/Tooltip";
 
 import { GITHUB_COLORS } from "./homeUtils";
 
@@ -31,8 +32,17 @@ const YearButtonItem = ({
   const isActive =
     selectedYear === year || (isLastYear && year === currentYear);
 
+  const alreadySelectedMessage = `You're already viewing ${year} contributions.`;
+  const viewContributionsMessage = `View contributions for ${year}.`;
+  const tooltipMessage = isActive
+    ? alreadySelectedMessage
+    : viewContributionsMessage;
+
   return (
-    <li key={year} className="home__github-contribution--year__list--item">
+    <li
+      key={year}
+      className="home__github-contribution--year__list--item relative"
+    >
       <button
         className={`home__github-contribution--year__list--item__button button${
           isActive ? " active" : ""
@@ -41,6 +51,8 @@ const YearButtonItem = ({
       >
         {year}
       </button>
+
+      <Tooltip>{tooltipMessage}</Tooltip>
     </li>
   );
 };
