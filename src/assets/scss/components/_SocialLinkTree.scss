@@ -5,12 +5,33 @@
     position: relative;
     width: max-content;
 
-    &:hover,
-    &:focus-within {
+    &--expandable {
       .social__item {
-        margin-left: 0;
-        opacity: 1;
-        scale: 1;
+        transition:
+          margin-left 200ms ease-in-out,
+          opacity 200ms ease-in-out,
+          scale 200ms ease-in-out;
+
+        &:not(:first-child) {
+          margin-left: -2.25em;
+          opacity: 0;
+          scale: 0.75;
+
+          @include touch {
+            margin-left: 0;
+            opacity: 1;
+            scale: 1;
+          }
+        }
+      }
+
+      &:hover,
+      &:focus-within {
+        .social__item {
+          margin-left: 0;
+          opacity: 1;
+          scale: 1;
+        }
       }
     }
   }
@@ -37,20 +58,6 @@
           opacity: 1;
           visibility: visible;
         }
-      }
-    }
-
-    &:not(:first-child) {
-      margin-left: -2.25em;
-      opacity: 0;
-      scale: 0.75;
-      transition: margin-left 200ms ease-in-out, opacity 200ms ease-in-out,
-        scale 200ms ease-in-out;
-
-      @include touch {
-        margin-left: 0;
-        opacity: 1;
-        scale: 1;
       }
     }
 
@@ -89,7 +96,13 @@
       color: var(--text-200);
       opacity: 0;
       visibility: hidden;
-      transition: top 200ms ease-in-out, opacity 200ms ease-in-out;
+      transition:
+        top 200ms ease-in-out,
+        opacity 200ms ease-in-out;
+    }
+
+    .tooltip {
+      font-size: 0.75em;
     }
   }
 }

@@ -42,7 +42,7 @@ const NavContent = () => {
             className="nav__menu--settings px-1 flex flex-ai-c flex-jc-fe"
             {...settingsAnimationProps}
           >
-            <SocialLinkTree />
+            <SocialLinkTree expandable={false} />
             <div className="nav__menu--settings__separator" />
             <MenuSettings />
           </motion.div>
