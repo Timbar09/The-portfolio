@@ -6,31 +6,33 @@ import {
   DiPostgresql as PostgresqlIcon,
 } from "react-icons/di";
 import {
-  TbBrandVscode as VscodeIcon,
-  TbBrandVite as ViteIcon,
   TbSql as SqlIcon,
+  TbBrandVite as ViteIcon,
+  TbBrandVscode as VscodeIcon,
 } from "react-icons/tb";
 import {
   FaGitAlt as GitIcon,
-  FaGithub as GithubIcon,
   FaHtml5 as HtmlIcon,
   FaCss3Alt as CssIcon,
+  FaGithub as GithubIcon,
 } from "react-icons/fa6";
 import {
-  BiLogoJavascript as JsIcon,
-  BiLogoTailwindCss as TailwindIcon,
   BiLogoSass as SassIcon,
-  BiLogoGitlab as GitlabIcon,
   BiLogoRedux as ReduxIcon,
+  BiLogoJavascript as JsIcon,
+  BiLogoGitlab as GitlabIcon,
+  BiLogoTailwindCss as TailwindIcon,
+  BiLogoTypescript as TypescriptIcon,
 } from "react-icons/bi";
 import {
-  SiRubyonrails as RailsIcon,
-  SiBootstrap as BootstrapIcon,
+  SiMui as MUIIcon,
+  SiYarn as YarnIcon,
+  SiLunacy as LunacyIcon,
+  SiVitest as VitestIcon,
   SiWebpack as WebpackIcon,
   SiPostman as PostmanIcon,
-  SiMui as MUIIcon,
-  SiLunacy as LunacyIcon,
-  SiYarn as YarnIcon,
+  SiRubyonrails as RailsIcon,
+  SiBootstrap as BootstrapIcon,
 } from "react-icons/si";
 import type { Theme } from "../../context/theme";
 
@@ -38,18 +40,18 @@ const getTechData = (theme: Theme) => {
   return [
     {
       id: 1,
-      name: "JavaScript",
-      icon: <JsIcon style={{ color: "#f0db4f" }} />,
-      category: "front-end",
-      description: "High-level language",
-    },
-
-    {
-      id: 2,
       name: "React",
       icon: <ReactIcon style={{ color: "#61dafb" }} />,
       category: "front-end",
       description: "UI JavaScript library",
+    },
+
+    {
+      id: 2,
+      name: "TypeScript",
+      icon: <TypescriptIcon style={{ color: "#3178c6" }} />,
+      category: "front-end",
+      description: "Typed superset of JavaScript",
     },
 
     {
@@ -230,6 +232,20 @@ const getTechData = (theme: Theme) => {
       icon: <CssIcon style={{ color: "#2965f1" }} />,
       category: "front-end",
       description: "Cascading Style Sheets",
+    },
+    {
+      id: 25,
+      name: "JavaScript",
+      icon: <JsIcon style={{ color: "#f0db4f" }} />,
+      category: "front-end",
+      description: "High-level language",
+    },
+    {
+      id: 26,
+      name: "Vitest",
+      icon: <VitestIcon style={{ color: "#646cff" }} />,
+      category: "tools",
+      description: "Unit testing framework",
     },
   ];
 };
