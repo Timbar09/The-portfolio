@@ -6,7 +6,7 @@ import Footer from "../../layout/Footer";
 
 import { animations, pageTransitionVariants } from "./animationUtils";
 
-type AnimationName = keyof typeof animations;
+type Animation = keyof typeof animations;
 type MotionTag = keyof JSX.IntrinsicElements & keyof typeof motion;
 
 /**
@@ -26,7 +26,7 @@ type MotionTag = keyof JSX.IntrinsicElements & keyof typeof motion;
  */
 
 export interface AnimatedComponentProps {
-  name?: AnimationName;
+  animation?: Animation;
   children?: React.ReactNode;
   className?: string;
   trigger?: "animate" | "whileInView";
@@ -38,7 +38,7 @@ export interface AnimatedComponentProps {
 }
 
 export const AnimatedComponent = ({
-  name = "fadeInUp",
+  animation = "fadeInUp",
   children,
   className = "",
   trigger = "animate",
@@ -50,7 +50,7 @@ export const AnimatedComponent = ({
 }: AnimatedComponentProps) => {
   const Tag = motion[tag] || motion.div;
 
-  const animationFunc = animations[name] || animations.fadeInUp;
+  const animationFunc = animations[animation] || animations.fadeInUp;
   const { initial, animate } = animationFunc(duration, delay);
 
   return (

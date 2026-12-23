@@ -1,4 +1,4 @@
-import ProjectCard from "./ProjectCard";
+import ProjectCard from "./project/Card";
 import ProjectModal from "./ProjectModal";
 
 import ProjectData from "../../data/projects.json";

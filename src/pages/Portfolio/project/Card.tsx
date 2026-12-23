@@ -1,14 +1,14 @@
 import { useRef, useState, type KeyboardEvent } from "react";
-import { useProjectModal } from "../../context/projectModal";
-import type { Project } from "../../context/projectModal/ProjectModalContext";
+import { useProjectModal } from "../../../context/projectModal";
+import type { Project } from "../../../context/projectModal/ProjectModalContext";
 
-import TechItem from "./TechItem";
-import Button from "../../components/Button";
-import Paragraph from "../../components/Paragraph";
+import TechItem from "../TechItem";
+import Button from "../../../components/Button";
+import Paragraph from "../../../components/Paragraph";
 
 import { IoSearch as ViewMoreIcon } from "react-icons/io5";
 
-import imagesObj from "./projectImages";
+import imagesObj from "./images";
 
 interface ProjectCardData extends Project {
   stackType: string;

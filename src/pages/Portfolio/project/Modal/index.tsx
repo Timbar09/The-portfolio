@@ -1,14 +1,14 @@
 import { useEffect, useRef } from "react";
-import { useProjectModal } from "../../context/projectModal";
+import { useProjectModal } from "../../../../context/projectModal";
 import { motion, AnimatePresence } from "framer-motion";
 
-import ProjectModalHeader from "./ProjectModalHeader";
-import ProjectModalImages from "./ProjectModalImages";
-import ProjectModalText from "./ProjectModalText";
+import Text from "./Text";
+import Images from "./Images";
+import Header from "./Header";
 
-import { trapFocus, modalAnimationProps } from "./projectUtils";
+import { trapFocus, modalAnimationProps } from "./utils";
 
-import imagesObj from "./projectImages";
+import imagesObj from "../images";
 
 const ProjectModal = () => {
   const modalRef = useRef<HTMLDivElement>(null);
@@ -29,16 +29,16 @@ const ProjectModal = () => {
           className="project__modal p-2"
           {...modalAnimationProps}
         >
-          <ProjectModalHeader
+          <Header
             project={selectedProject}
             handleCloseButtonClick={toggleProjectModal}
           />
 
           <div className="project__modal--container flex flex-col">
             <div className="project__modal--body">
-              <ProjectModalImages imageUrls={bgImages} />
+              <Images imageUrls={bgImages} />
 
-              <ProjectModalText project={selectedProject} />
+              <Text project={selectedProject} />
             </div>
           </div>
         </motion.div>
