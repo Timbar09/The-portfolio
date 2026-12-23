@@ -1,14 +1,16 @@
+import { JSX } from "react";
 import MyLink from "../../components/MyLink";
 import { AnimatedComponent } from "../../components/Animations";
 
-import { RiSpeakLine as CommsIcon } from "react-icons/ri";
-import { MdOutlineHandshake as CollabIcon } from "react-icons/md";
-import { LuTimer as TimeIcon } from "react-icons/lu";
-import { LuPocketKnife as AdaptIcon } from "react-icons/lu";
-
 import Tooltip from "../../components/Tooltip";
+import Paragraph from "../../components/Paragraph";
+
+import { LuTimer as TimeIcon } from "react-icons/lu";
+import { RiSpeakLine as CommsIcon } from "react-icons/ri";
+import { LuPocketKnife as AdaptIcon } from "react-icons/lu";
+import { MdOutlineHandshake as CollabIcon } from "react-icons/md";
+
 import { softSkills } from "./aboutUtils";
-import { JSX } from "react";
 
 const icons: Record<string, JSX.Element> = {
   communication: <CommsIcon />,
@@ -46,12 +48,12 @@ const AboutSoftSkills = () => {
             duration={1.5}
             delay={index * 0.2}
           >
-            <h4 className="flex flex-ai-c gap-1 page__text-3">
+            <h4 className="flex flex-ai-c gap-1 fs__lg">
               {icons[skill.title.toLowerCase()]}
               {skill.title}
             </h4>
 
-            <p className="page__text-2">{skill.description}</p>
+            <Paragraph>{skill.description}</Paragraph>
           </AnimatedComponent>
         ))}
       </ul>

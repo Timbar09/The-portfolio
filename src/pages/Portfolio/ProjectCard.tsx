@@ -4,6 +4,7 @@ import type { Project } from "../../context/projectModal/ProjectModalContext";
 
 import TechItem from "./TechItem";
 import Button from "../../components/Button";
+import Paragraph from "../../components/Paragraph";
 
 import { IoSearch as ViewMoreIcon } from "react-icons/io5";
 
@@ -105,7 +106,7 @@ const ProjectCard = ({ project, index }: ProjectCardProps) => {
               onBlur={() => setActiveCard(-1)}
             />
           ) : (
-            <span className="portfolio__project--badge page__text-1">
+            <span className="portfolio__project--badge fs__sm">
               {project.stackType}
             </span>
           )}
@@ -143,12 +144,12 @@ const ProjectCardTop = ({ project, logo, isActive }: ProjectCardTopProps) => {
       </div>
 
       <div className="portfolio__project--title flex flex-col gap-1">
-        <h3 className="portfolio__project--title__text page__text-3">
+        <h3 className="portfolio__project--title__text fs__lg">
           {project.title}
         </h3>
 
         {isActive && (
-          <span className="portfolio__project--badge page__text-1">
+          <span className="portfolio__project--badge fs__sm">
             {project.stackType}
           </span>
         )}
@@ -161,12 +162,12 @@ const ProjectCardBottom = ({ project, isActive }: ProjectCardBottomProps) => {
   return (
     <div className="portfolio__project--bottom flex flex-col" inert={!isActive}>
       <div className="portfolio__project--description__container grid">
-        <p
-          className="portfolio__project--description page__text-2"
-          aria-hidden={!isActive}
+        <Paragraph
+          className="portfolio__project--description"
+          isHidden={!isActive}
         >
           {project.description.brief}
-        </p>
+        </Paragraph>
       </div>
 
       <div className="portfolio__project--tech grid" inert={!isActive}>

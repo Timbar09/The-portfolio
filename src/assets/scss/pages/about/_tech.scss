@@ -8,6 +8,8 @@
   &--list {
     &__item {
       position: relative;
+      padding-block: clamp(0.25em, 1vw, 0.5em);
+      padding-inline: clamp(0.5em, 2vw, 0.75em);
       background-color: var(--opaque-20);
       border: solid 0.105em var(--opaque-40);
       border-radius: var(--radius-200);
@@ -15,10 +17,6 @@
 
       svg {
         font-size: clamp(1.25em, 4vw, 1.5em);
-      }
-
-      h4 {
-        margin-bottom: 0.15em;
       }
     }
   }

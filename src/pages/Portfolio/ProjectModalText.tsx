@@ -14,7 +14,7 @@ const ProjectModalText = ({ project }: ProjectModalTextProps) => {
       <section className="project__modal--body__text--overview">
         <h3>Overview</h3>
 
-        <p className="my-2 page__text-2"> {overview} </p>
+        <p className="my-2 fs__md"> {overview} </p>
       </section>
 
       <section className="project__modal--body__text--tech">
@@ -30,13 +30,13 @@ const ProjectModalText = ({ project }: ProjectModalTextProps) => {
       <section className="project__modal--body__text--problem">
         <h3>Problem Statement</h3>
 
-        <p className="my-2 page__text-2"> {problem} </p>
+        <p className="my-2 fs__md"> {problem} </p>
       </section>
 
       <section className="project__modal--body__text--features">
         <h3>Features & Functionalities</h3>
 
-        <ul className="pl-3 my-2 page__text-2">
+        <ul className="pl-3 my-2 fs__md">
           {features.map((item, index) => (
             <li key={index}>
               <span>{`${item.split(":")[0]}: `}</span>
@@ -49,7 +49,7 @@ const ProjectModalText = ({ project }: ProjectModalTextProps) => {
       <section className="project__modal--body__text--summary">
         <h3>Summary</h3>
 
-        <p className="my-2 page__text-2"> {summary} </p>
+        <p className="my-2 fs__md"> {summary} </p>
       </section>
     </div>
   );

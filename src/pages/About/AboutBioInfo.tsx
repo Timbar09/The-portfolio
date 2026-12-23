@@ -1,10 +1,11 @@
 import { useState } from "react";
 import quotes from "../../data/quotes.json";
 
-import SocialLinkTree from "../../components/SocialLinkTree";
 import Button from "../../components/Button";
-import { AnimatedComponent } from "../../components/Animations";
 import Tooltip from "../../components/Tooltip";
+import Paragraph from "../../components/Paragraph";
+import SocialLinkTree from "../../components/SocialLinkTree";
+import { AnimatedComponent } from "../../components/Animations";
 
 import { IoMdDownload as DownloadIcon } from "react-icons/io";
 import { BiSolidQuoteLeft as OpenQuotationIcon } from "react-icons/bi";
@@ -14,6 +15,8 @@ import { MdOutlineRefresh as RefreshIcon } from "react-icons/md";
 import { displayQuote } from "./aboutUtils";
 
 import bioImage from "../../assets/images/miles_processed.png";
+
+const BASE_CN = "about__bio--info";
 
 const AboutBioInfo = () => {
   const [quote, setQuote] = useState(quotes[0]);
@@ -27,38 +30,45 @@ const AboutBioInfo = () => {
     }
   };
 
+  const baseContactCN = `${BASE_CN}__contact`;
+
+  const baseLink = "https://docs.google.com/document/d/",
+    resumeLink = `${baseLink}1rOU5wqF-9cZJrHmSSsP3YFXvpCAB7M-cY_R3njqn6Vs/view?usp=sharing`,
+    resumeDownloadLink = `${baseLink}1rOU5wqF-9cZJrHmSSsP3YFXvpCAB7M-cY_R3njqn6Vs/export?format=pdf`;
+
   return (
     <AnimatedComponent
-      className="about__bio--info grid"
-      name="fadeInLeft"
+      className={`${BASE_CN} grid`}
+      animation="fadeInLeft"
       duration={1}
       delay={1.25}
     >
-      <div
-        className="about__bio--info__container"
-        onMouseEnter={handleMouseEnter}
-      >
-        <div className="about__bio--info__image">
+      <div className={`${BASE_CN}__container`} onMouseEnter={handleMouseEnter}>
+        <div className={`${BASE_CN}__image`}>
           <img
             src={bioImage}
             alt="Miles Mosweu"
             className="about__bio--image"
           />
 
-          <div className="about__bio--info__contact">
-            <div className="about__bio--info__contact--content p-2 flex flex-col flex-jc-sb gap-1">
+          <div className={baseContactCN}>
+            <div
+              className={`${baseContactCN}--content p-2 flex flex-col flex-jc-sb gap-1`}
+            >
               <div>
-                <p className="about__bio--info__contact--name">Miles Mosweu</p>
-                <p className="about__bio--info__contact--title page__text-2">
+                <Paragraph className={`${baseContactCN}--name`} size="xl">
+                  Miles Mosweu
+                </Paragraph>
+                <Paragraph className={`${baseContactCN}--title mt-1`}>
                   Full Stack Developer
-                </p>
+                </Paragraph>
 
-                <div className="about__bio--info__contact--socials grid grid-pi-c">
+                <div className={`${baseContactCN}--socials grid grid-pi-c`}>
                   <SocialLinkTree />
                 </div>
               </div>
 
-              <div className="about__bio--info__contact--quote p-2">
+              <div className={`${baseContactCN}--quote p-2`}>
                 <blockquote>{`"${quote.content}"`}</blockquote>
                 <cite>&mdash; {quote.author}</cite>
 
@@ -66,7 +76,7 @@ const AboutBioInfo = () => {
                 <CloseQuotationIcon className="quotation quotation__close" />
 
                 <button
-                  className="about__bio--info__contact--quote__button"
+                  className={`${baseContactCN}--quote__button`}
                   onClick={fetchQuote}
                   title="Refresh quote"
                 >
@@ -78,24 +88,20 @@ const AboutBioInfo = () => {
         </div>
 
         <AnimatedComponent
-          name="fadeInDown"
+          animation="fadeInDown"
           delay={2}
-          className="about__bio--info__button--list flex gap-2 relative"
+          className={`${BASE_CN}__button--list flex gap-2 relative`}
         >
-          <div className="about__bio--info__button">
-            <Button
-              text="View Resume"
-              variant="secondary"
-              path="https://docs.google.com/document/d/1rOU5wqF-9cZJrHmSSsP3YFXvpCAB7M-cY_R3njqn6Vs/view?usp=sharing"
-            />
+          <div className={`${BASE_CN}__button`}>
+            <Button text="View Resume" variant="secondary" path={resumeLink} />
             <Tooltip isLink>View my Resume on Google Docs</Tooltip>
           </div>
 
-          <div className="about__bio--info__button">
+          <div className={`${BASE_CN}__button`}>
             <Button
               text=""
               variant="tertiary"
-              path="https://docs.google.com/document/d/1rOU5wqF-9cZJrHmSSsP3YFXvpCAB7M-cY_R3njqn6Vs/export?format=pdf"
+              path={resumeDownloadLink}
               icon={<DownloadIcon />}
             />
 

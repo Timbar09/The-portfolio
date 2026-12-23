@@ -31,7 +31,7 @@ export const TabButtons = <T extends CategorizedTabData>({
       <ul className="tab__list flex">
         <li>
           <button
-            className={`tab__button py-1 page__text-2 ${
+            className={`tab__button py-1 fs__md ${
               activeTab === "all" ? "tab__button--active" : ""
             }`}
             onClick={() => setActiveTab && setActiveTab("all")}
@@ -46,7 +46,7 @@ export const TabButtons = <T extends CategorizedTabData>({
           return (
             <li key={category}>
               <button
-                className={`tab__button py-1 page__text-2 ${
+                className={`tab__button py-1 fs__md ${
                   activeTab === category ? "tab__button--active" : ""
                 }`}
                 onClick={() => setActiveTab && setActiveTab(category)}

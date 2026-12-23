@@ -2,6 +2,7 @@ import Button from "../../components/Button";
 import Tooltip from "../../components/Tooltip";
 import SocialLinkTree from "../../components/SocialLinkTree";
 import PageBackgroundImage from "../../components/PageBackgroundImage";
+import Paragraph from "../../components/Paragraph";
 
 import darkBgImg from "../../assets/images/hero-bg-dark.webp";
 import lightBgImg from "../../assets/images/hero-bg-light.webp";
@@ -24,10 +25,10 @@ const Hero = () => {
         </div>
 
         <div className="home__hero--group">
-          <p className="home__hero--description page__text-3">
+          <Paragraph className="home__hero--description" size="lg">
             I craft unique, functional and modern websites that captivate and
             invite engagement.
-          </p>
+          </Paragraph>
         </div>
 
         <div className="home__hero--buttons home__hero--group flex flex-wrap flex-jc-c flex-ai-c flex_md-jc-fs flex-wrap gap-2">

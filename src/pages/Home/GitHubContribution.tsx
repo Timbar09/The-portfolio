@@ -87,7 +87,7 @@ const GitHubContribution = () => {
 
         <div className="home__github-contribution--grid flex flex-col gap-2">
           <AnimatedComponent
-            name="fadeInUp"
+            animation="fadeInUp"
             trigger="whileInView"
             className="relative"
           >
@@ -101,7 +101,7 @@ const GitHubContribution = () => {
 
           <AnimatedComponent
             tag="ul"
-            name="enter"
+            animation="enter"
             trigger="whileInView"
             className="home__github-contribution--year__list flex flex-jc-c flex_lg-jc-fs gap-1 flex-wrap"
             aria-label="GitHub contribution years"

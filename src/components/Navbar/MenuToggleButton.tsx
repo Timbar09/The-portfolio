@@ -4,7 +4,7 @@ const MenuToggleButton = () => {
   const { toggleMenu } = useMenu();
 
   return (
-    <div className="nav__menu-toggle--wrap py-3">
+    <div className="nav__menu-toggle--wrap py-2">
       <button
         type="button"
         onClick={toggleMenu}

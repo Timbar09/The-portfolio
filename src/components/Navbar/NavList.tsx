@@ -9,7 +9,7 @@ const NavContent = () => {
       {NAV_LINKS.map((link) => (
         <li key={link.id} className="nav__list--item">
           <NavLink
-            className="nav__list--item__link relative py-1"
+            className="nav__list--item__link relative fs__md py-1"
             to={link.path}
           >
             {({ isActive }) => (

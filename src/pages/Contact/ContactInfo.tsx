@@ -1,5 +1,8 @@
 import { JSX, useState } from "react";
+
+import Tooltip from "../../components/Tooltip";
 import { AnimatedComponent } from "../../components/Animations";
+import Paragraph from "../../components/Paragraph";
 
 import { TbCopy as CopyIcon } from "react-icons/tb";
 import { MdOutlineAlternateEmail as EmailIcon } from "react-icons/md";
@@ -8,8 +11,6 @@ import {
   BsPersonWorkspace as WorkIcon,
   BsCheckLg as CopySuccessIcon,
 } from "react-icons/bs";
-
-import Tooltip from "../../components/Tooltip";
 
 export interface InfoItemTextProps {
   title: string;
@@ -34,12 +35,12 @@ const InfoItemText = ({ title, description }: InfoItemTextProps) => {
 
   return (
     <div className="contact__info--text flex flex-col gap-1">
-      <h3 className="contact__info--title page__text-3">{title}</h3>
+      <h3 className="contact__info--title fs__lg">{title}</h3>
 
       {link ? (
         <a
           href={link.href}
-          className="contact__info--description__link link link__default page__text-2 relative"
+          className="contact__info--description__link link link__default fs__md relative"
           rel="noopener noreferrer"
         >
           {icon && icon}
@@ -49,11 +50,11 @@ const InfoItemText = ({ title, description }: InfoItemTextProps) => {
           <Tooltip isLink>{link.tooltip}</Tooltip>
         </a>
       ) : (
-        <p className="contact__info--description page__text-2 m-0">
+        <Paragraph className="contact__info--description m-0">
           {icon && icon}
 
           {text}
-        </p>
+        </Paragraph>
       )}
     </div>
   );
@@ -95,7 +96,7 @@ const ContactInfo = () => {
         icon: (
           <AnimatedComponent
             tag="span"
-            name="enter"
+            animation="enter"
             duration={1.25}
             delay={1.5}
             className="contact__info--description__icon relative"
@@ -133,7 +134,7 @@ const ContactInfo = () => {
         <ul className="contact__info--list flex flex-col flex_md-row flex_md-jc-c gap-2">
           {info.map(({ icon, title, description }, index) => (
             <AnimatedComponent
-              name="enter"
+              animation="enter"
               delay={index * 0.3}
               tag="li"
               key={index}

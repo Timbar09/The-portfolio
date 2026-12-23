@@ -1,0 +1,17 @@
+.fs {
+  &__sm {
+    font-size: clamp(0.6125em, 1.25vw, 0.75em);
+  }
+
+  &__md {
+    font-size: clamp(0.875em, 2vw, 1em);
+  }
+
+  &__lg {
+    font-size: clamp(1em, 2.5vw, 1.25em);
+  }
+
+  &__xl {
+    font-size: clamp(1.125em, 3vw, 1.5em);
+  }
+}

@@ -1,6 +1,7 @@
 import AboutBioInfo from "./AboutBioInfo";
 import { PageSubtitle } from "../PageTitles";
 import { AnimatedComponent } from "../../components/Animations";
+import Paragraph from "../../components/Paragraph";
 
 const AboutBio = () => {
   const yearCount = new Date().getFullYear() - 2020;
@@ -31,9 +32,9 @@ const AboutBio = () => {
         duration={1}
         delay={1}
       >
-        <div className="about__bio--description__text page__text-2">
+        <div className="about__bio--description__text">
           {bioParagraphs.map((paragraph, index) => (
-            <p key={index}>{paragraph}</p>
+            <Paragraph key={index}>{paragraph}</Paragraph>
           ))}
         </div>
       </AnimatedComponent>
