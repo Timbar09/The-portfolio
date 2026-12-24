@@ -37,11 +37,17 @@ export const TabButtons = <T extends CategorizedTabData>({
             onClick={() => setActiveTab && setActiveTab("all")}
           >
             All
+            {activeTab !== "all" && (
+              <Tooltip styles={{ fontWeight: "300" }}>Show all</Tooltip>
+            )}
           </button>
         </li>
 
         {[...new Set(tabData.map((item) => item.category))].map((category) => {
           const tabTitle = category.charAt(0).toUpperCase() + category.slice(1);
+
+          const tooltipLastWord =
+            tabTitle.toLocaleLowerCase() === "tools" ? "" : "technologies";
 
           return (
             <li key={category}>
@@ -52,9 +58,12 @@ export const TabButtons = <T extends CategorizedTabData>({
                 onClick={() => setActiveTab && setActiveTab(category)}
               >
                 {tabTitle}
-                <Tooltip styles={{ fontWeight: "300" }}>
-                  Show {tabTitle} technologies
-                </Tooltip>
+
+                {activeTab !== category && (
+                  <Tooltip styles={{ fontWeight: "300" }}>
+                    Show {tabTitle} {tooltipLastWord}
+                  </Tooltip>
+                )}
               </button>
             </li>
           );
