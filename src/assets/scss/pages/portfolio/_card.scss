@@ -123,6 +123,8 @@
     }
 
     &--title {
+      gap: 0.25rem;
+
       &__text {
         color: var(--text-400);
         transition: color 300ms ease-in-out;
@@ -139,17 +141,6 @@
       .button {
         padding: 0.25em 0.75em;
       }
-    }
-
-    &--badge {
-      padding: 0.5em 0.75em;
-      font-weight: 500;
-      color: var(--text-100);
-      background-color: var(--opaque-20);
-      border: solid 0.125em var(--opaque-30);
-      border-radius: var(--radius-100);
-      text-transform: uppercase;
-      transition: bottom 300ms ease-in-out;
     }
 
     &--bottom {

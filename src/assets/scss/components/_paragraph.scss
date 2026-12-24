@@ -1,3 +1,5 @@
+@use "../utils/" as *;
+
 .fs {
   &__sm {
     font-size: clamp(0.6125em, 1.25vw, 0.75em);

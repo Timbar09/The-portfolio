@@ -1,6 +1,8 @@
 import type { JSX } from "react";
 import { useTheme } from "../../context/theme";
 
+import Badge from "../../components/Badge";
+
 import { FaFileCode as CodeIcon } from "react-icons/fa";
 import { IoLogoHtml5 as HtmlIcon } from "react-icons/io5";
 import { FaCss3Alt as CssIcon } from "react-icons/fa6";
@@ -87,10 +89,11 @@ const TechItem = ({ item, isCardHovered }: TechItemProps) => {
     ),
   };
 
+  const techIcon = techIcons[item] || <CodeIcon />;
+
   return (
-    <li className="portfolio__project--tech__item fs__sm flex flex-ai-c">
-      {techIcons[item] || <CodeIcon />}
-      <span>{item}</span>
+    <li>
+      <Badge variant="contrast" icon={techIcon} label={item} />
     </li>
   );
 };

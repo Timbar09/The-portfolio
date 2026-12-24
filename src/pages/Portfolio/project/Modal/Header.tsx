@@ -1,7 +1,7 @@
-import Button from "../../components/Button";
-import Tooltip from "../../components/Tooltip";
+import Button from "../../../../components/Button";
+import Tooltip from "../../../../components/Tooltip";
 
-import type { Project } from "../../context/projectModal/ProjectModalContext";
+import type { Project } from "../../../../context/projectModal/ProjectModalContext";
 
 import { FaGitAlt as SourceCodeIcon } from "react-icons/fa6";
 import { IoCloseCircle as CloseModalIcon } from "react-icons/io5";

@@ -9,6 +9,7 @@ import Paragraph from "../../../components/Paragraph";
 import { IoSearch as ViewMoreIcon } from "react-icons/io5";
 
 import imagesObj from "./images";
+import Badge from "../../../components/Badge";
 
 interface ProjectCardData extends Project {
   stackType: string;
@@ -106,9 +107,7 @@ const ProjectCard = ({ project, index }: ProjectCardProps) => {
               onBlur={() => setActiveCard(-1)}
             />
           ) : (
-            <span className="portfolio__project--badge fs__sm">
-              {project.stackType}
-            </span>
+            <Badge label={project.stackType.toUpperCase()} />
           )}
         </div>
 
@@ -143,14 +142,14 @@ const ProjectCardTop = ({ project, logo, isActive }: ProjectCardTopProps) => {
         />
       </div>
 
-      <div className="portfolio__project--title flex flex-col gap-1">
+      <div className="portfolio__project--title flex flex-col">
         <h3 className="portfolio__project--title__text fs__lg">
           {project.title}
         </h3>
 
         {isActive && (
-          <span className="portfolio__project--badge fs__sm">
-            {project.stackType}
+          <span className="grid">
+            <Badge label={project.stackType.toUpperCase()} />
           </span>
         )}
       </div>

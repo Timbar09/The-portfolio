@@ -1,5 +1,5 @@
 import { PageTitle, PageSubtitle } from "../PageTitles";
-import ProjectList from "./ProjectList";
+import ProjectList from "./project/List";
 import MetaTags from "../../components/MetaTags";
 import { AnimatedComponent, PageTransition } from "../../components/Animations";
 

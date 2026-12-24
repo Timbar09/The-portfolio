@@ -1,6 +1,6 @@
-import type { Project } from "../../context/projectModal/ProjectModalContext";
+import type { Project } from "../../../../context/projectModal/ProjectModalContext";
 
-import TechItem from "./TechItem";
+import TechItem from "../../TechItem";
 
 interface ProjectModalTextProps {
   project: Project;

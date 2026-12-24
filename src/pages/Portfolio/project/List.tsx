@@ -1,7 +1,7 @@
-import ProjectCard from "./project/Card";
-import ProjectModal from "./ProjectModal";
+import ProjectCard from "./Card";
+import ProjectModal from "./Modal";
 
-import ProjectData from "../../data/projects.json";
+import ProjectData from "../../../data/projects.json";
 
 const ProjectList = () => {
   const data = ProjectData.slice(0, 5);

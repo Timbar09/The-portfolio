@@ -22,26 +22,5 @@
         margin: 0;
       }
     }
-
-    &--tech {
-      &__item {
-        gap: 0.25em;
-        padding: 0.5em;
-        border: solid 0.125em var(--opaque-400);
-        color: var(--bg-300);
-        background-color: var(--text-300);
-        border-radius: var(--radius-200);
-        cursor: default;
-
-        svg {
-          color: var(--opaque-light-200);
-          transition: color 150ms ease-in-out;
-
-          @include touch {
-            color: var(--text-300);
-          }
-        }
-      }
-    }
   }
 }

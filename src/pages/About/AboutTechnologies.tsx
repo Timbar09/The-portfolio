@@ -2,11 +2,11 @@ import { JSX, useState } from "react";
 import { motion } from "framer-motion";
 import { useTheme } from "../../context/theme";
 
-import getTechData from "./techData";
+import Badge from "../../components/Badge";
 import { TabButtons, TabContent } from "../../components/Tabs";
 import { AnimatedComponent } from "../../components/Animations";
-import Tooltip from "../../components/Tooltip";
 
+import getTechData from "./techData";
 export interface RenderTechItemsProps {
   data: {
     id: number;
@@ -35,21 +35,14 @@ const RenderTechItems = ({ data, activeTab }: RenderTechItemsProps) => {
             return item;
           }
         })
-        .map((item) => (
-          <motion.li
-            className="about__tech--list__item"
-            key={item.id}
-            {...techItemAnimationProps}
-          >
-            <div className="about__tech--list__item--content flex gap-1 flex-ai-c">
-              {item.icon}
-
-              <h4 className="fs__md">{item.name}</h4>
-            </div>
-
-            <Tooltip>{item.description}</Tooltip>
-          </motion.li>
-        ))}
+        .map((item) => {
+          const { id, icon, name, description } = item;
+          return (
+            <motion.li key={id} {...techItemAnimationProps}>
+              <Badge icon={icon} label={name} tooltip={description} />
+            </motion.li>
+          );
+        })}
     </ul>
   );
 };
