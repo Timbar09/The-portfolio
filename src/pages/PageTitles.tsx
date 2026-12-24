@@ -1,8 +1,10 @@
 import { motion } from "framer-motion";
-import { AnimatedComponent } from "../components/Animations";
 
 import MyLink from "../components/MyLink";
 import Tooltip from "../components/Tooltip";
+import { AnimatedComponent } from "../components/Animations";
+
+import { BsArrowRight as ArrowIcon } from "react-icons/bs";
 
 export interface WordProps {
   fade: boolean;
@@ -79,15 +81,6 @@ export const PageTitle = ({
   secondWord,
   fadeLeft = true,
 }: PageTitleProps) => {
-  // const titleVariants = {
-  //   initial: { opacity: 0, y: 20 },
-  //   animate: {
-  //     opacity: 1,
-  //     y: 0,
-  //   },
-  //   transition: { duration: 0.5 },
-  // };
-
   return (
     <AnimatedComponent tag="h1" className="title page__title">
       <Word fade={fadeLeft} wordPosition="first">
@@ -127,7 +120,7 @@ export const PageSubtitle = ({
               text={linkData.text}
               path={linkData.path}
               variant="highlighted"
-              showIcon={false}
+              icon={<ArrowIcon />}
             />
 
             {linkData.tooltip && (
