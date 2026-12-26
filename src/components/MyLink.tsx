@@ -10,7 +10,7 @@ export const REF = `?ref/=${BASE_URL}`;
 
 const LinkGoesToExternalSite = ({ props }: { props: ButtonProps }) => {
   const isIconOnRight = props.iconPosition?.toLowerCase() === "right";
-  const iconPositionCN = isIconOnRight ? " " : "flex-row-reverse ";
+  const iconPositionCN = isIconOnRight ? " " : " flex-row-reverse ";
 
   return (
     <a
@@ -37,7 +37,7 @@ const LinkGoesToExternalSite = ({ props }: { props: ButtonProps }) => {
 
 const LinkGoesToInternalPage = ({ props }: { props: ButtonProps }) => {
   const isIconOnRight = props.iconPosition?.toLowerCase() === "right";
-  const iconPositionCN = isIconOnRight ? " " : "flex-row-reverse ";
+  const iconPositionCN = isIconOnRight ? " " : " flex-row-reverse ";
 
   return (
     <NavLink
@@ -66,7 +66,7 @@ const LinkGoesToPageSection = ({
   props: ButtonProps & { path: string };
 }) => {
   const isIconOnRight = props.iconPosition?.toLowerCase() === "right";
-  const iconPositionCN = isIconOnRight ? " " : "flex-row-reverse ";
+  const iconPositionCN = isIconOnRight ? " " : " flex-row-reverse ";
 
   return (
     <SmoothScrollLink

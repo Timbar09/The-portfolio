@@ -1,9 +1,12 @@
 :root {
   // COLORS
+
+  // COLORS - Primary
   --tomato: hsl(9, 100%, 64%);
   --orange: hsl(32, 100%, 64%);
   --yellow: hsl(60, 100%, 82%);
 
+  // COLORS - Lightmode
   --white: hsl(0, 0%, 100%);
   --lightest-gray: hsl(0, 0%, 98%);
   --lighter-gray: hsl(0, 0%, 96%);
@@ -12,6 +15,7 @@
   --mid-gray: hsl(0, 1%, 64%);
   --lower-mid-gray: hsl(0, 1%, 48%);
 
+  // COLORS - Darkmode
   --deep-blue: hsl(210, 56%, 4%);
   --midnight-blue: hsl(213, 31%, 6%);
   --charcoal-blue: hsl(216, 20%, 10%);
@@ -20,6 +24,7 @@
   --dark-blue: hsl(213, 39%, 9%);
   --blue-gray: hsl(220, 23%, 38%);
 
+  // COLORS - Opaques
   --opaque-10: hsla(0, 0%, 100%, 0.01);
   --opaque-20: hsla(0, 0%, 100%, 0.03);
   --opaque-30: hsla(0, 0%, 100%, 0.05);
@@ -29,11 +34,13 @@
   --opaque-300: hsla(0, 0%, 100%, 0.5);
   --opaque-400: hsla(0, 0%, 100%, 0.7);
 
+  // COLORS - Opaque Lights
   --opaque-light-100: hsla(0, 0%, 0%, 0.1);
   --opaque-light-200: hsla(0, 0%, 0%, 0.3);
   --opaque-light-300: hsla(0, 0%, 0%, 0.5);
   --opaque-light-400: hsla(0, 0%, 0%, 0.7);
 
+  // COLORS - Opaque Backgrounds for Hero and Contact Sections
   --hero-opaque-bg-100: hsla(210, 60%, 4%, 0.4);
   --hero-opaque-bg-200: hsla(210, 60%, 4%, 0.85);
   --contact-opaque-bg-100: hsla(213, 29%, 6%, 0.25);

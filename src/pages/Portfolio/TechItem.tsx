@@ -93,7 +93,7 @@ const TechItem = ({ item, isCardHovered }: TechItemProps) => {
 
   return (
     <li>
-      <Badge variant="contrast" icon={techIcon} label={item} />
+      <Badge icon={techIcon} label={item} />
     </li>
   );
 };

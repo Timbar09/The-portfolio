@@ -24,7 +24,7 @@ const ActualButton = ({ props }: { props: ButtonProps }) => {
   const buttonTypeCN = isSubmitButton ? submitButtonCN : "";
 
   const isIconOnRight = props.iconPosition?.toLowerCase() === "right";
-  const iconPositionCN = isIconOnRight ? " " : "flex-row-reverse ";
+  const iconPositionCN = isIconOnRight ? " " : " flex-row-reverse ";
 
   return (
     <button

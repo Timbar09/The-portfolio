@@ -24,7 +24,7 @@ const Badge = ({
 
   return (
     <span className={`badge ${classNames} flex-inline flex-ai-c relative`}>
-      <div className="badge__icon grid">{icon && icon}</div>
+      {icon && <div className="badge__icon grid">{icon}</div>}
 
       <Paragraph className="badge__text my-0" size={size}>
         {label}
