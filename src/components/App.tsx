@@ -14,6 +14,7 @@ const HomePage = lazy(() => import("../pages/Home"));
 const AboutPage = lazy(() => import("../pages/About"));
 const Contact = lazy(() => import("../pages/Contact"));
 const PortfolioPage = lazy(() => import("../pages/Portfolio"));
+const ProjectsPage = lazy(() => import("../pages/Portfolio/project/ListPage"));
 
 const App = () => {
   const location = useLocation();
@@ -35,14 +36,24 @@ const App = () => {
                     </Suspense>
                   }
                 />
-                <Route
-                  path="/portfolio"
-                  element={
-                    <Suspense fallback={null}>
-                      <PortfolioPage />
-                    </Suspense>
-                  }
-                />
+                <Route path="/portfolio">
+                  <Route
+                    index
+                    element={
+                      <Suspense fallback={null}>
+                        <PortfolioPage />
+                      </Suspense>
+                    }
+                  />
+                  <Route
+                    path="projects"
+                    element={
+                      <Suspense fallback={null}>
+                        <ProjectsPage />
+                      </Suspense>
+                    }
+                  />
+                </Route>
                 <Route
                   path="/about"
                   element={
