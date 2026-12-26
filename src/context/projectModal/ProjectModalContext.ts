@@ -18,6 +18,7 @@ export interface Project {
   tech: string[];
   live: string | null;
   code: string;
+  featured: boolean;
 }
 
 export interface ProjectModalContextValue {

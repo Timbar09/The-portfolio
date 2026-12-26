@@ -3,14 +3,30 @@ import ProjectModal from "./Modal";
 
 import ProjectData from "../../../data/projects.json";
 
-const ProjectList = () => {
-  const data = ProjectData.slice(0, 5);
+interface ProjectListProps {
+  showAll?: boolean;
+}
+
+const ProjectList = ({ showAll = false }: ProjectListProps) => {
+  const data = showAll
+    ? ProjectData
+    : ProjectData.filter((project) => project.featured);
+
+  const featuredOrAllCN = showAll ? "__all" : "__featured",
+    className = ` portfolio__project--list${featuredOrAllCN}`;
 
   return (
     <>
-      <ul className="portfolio__project--list grid">
+      <ul className={`portfolio__project--list${className} grid`}>
         {data.map((project, index) => {
-          return <ProjectCard key={index} project={project} index={index} />;
+          return (
+            <ProjectCard
+              key={index}
+              project={project}
+              index={index}
+              expanded={showAll}
+            />
+          );
         })}
 
         <ProjectModal />

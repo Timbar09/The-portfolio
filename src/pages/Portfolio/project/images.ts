@@ -40,6 +40,14 @@ const projectImages: Record<string, ProjectImages> = {
     bgImages: [conferenceBgImage, conferenceBgImage],
     logo: conferenceLogoImage,
   },
+  todoapp: {
+    bgImages: [placeHolderLogo, placeHolderLogo],
+    logo: placeHolderLogo,
+  },
+  awesomebooks: {
+    bgImages: [placeHolderLogo, placeHolderLogo],
+    logo: placeHolderLogo,
+  },
 };
 
 export default projectImages;

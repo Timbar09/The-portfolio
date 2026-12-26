@@ -13,13 +13,24 @@
   &__project {
     &--list {
       gap: var(--spacing, 1rem);
-      max-width: 30em;
       margin: 0 auto;
 
-      @include breakpoint-up(md) {
-        grid-template-columns: repeat(2, 1fr);
-        max-width: none;
-        margin: 0;
+      &__featured {
+        max-width: 30em;
+
+        @include breakpoint-up(md) {
+          grid-template-columns: repeat(2, 1fr);
+          max-width: none;
+        }
+      }
+
+      &__all {
+        max-width: 35em;
+
+        @include breakpoint-up(lg) {
+          grid-template-columns: repeat(2, 1fr);
+          max-width: none;
+        }
       }
     }
   }

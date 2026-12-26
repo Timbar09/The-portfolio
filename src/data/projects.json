@@ -25,7 +25,8 @@
     ],
     "code": "https://github.com/stephenkati/gaming_console_reservation_front_end",
     "live": "https://console-hub.netlify.app/",
-    "stackType": "fullstack"
+    "stackType": "fullstack",
+    "featured": true
   },
   {
     "title": "BudgetTrail",
@@ -55,7 +56,8 @@
     ],
     "code": "https://github.com/Timbar09/BudgetTrail",
     "live": "https://budgettrail.onrender.com/",
-    "stackType": "fullstack"
+    "stackType": "fullstack",
+    "featured": true
   },
   {
     "title": "Space Traveler's Hub",
@@ -76,7 +78,8 @@
     "tech": ["React", "Redux", "Bootstrap", "REST API"],
     "code": "https://github.com/Timbar09/React-Redux-Group-Project-Space-Travelers-Hub",
     "live": "https://spacetravelershub-react.onrender.com/",
-    "stackType": "frontend"
+    "stackType": "frontend",
+    "featured": true
   },
   {
     "title": "Blogister",
@@ -108,7 +111,8 @@
     ],
     "code": "https://github.com/Timbar09/Blogister",
     "live": null,
-    "stackType": "fullstack"
+    "stackType": "fullstack",
+    "featured": true
   },
   {
     "title": "ALT Confrence 2023",
@@ -130,7 +134,8 @@
     "tech": ["JavaScript", "CSS3", "HTML5", "GitHub", "Terminal"],
     "code": "https://github.com/Timbar09/Africas-Leading-Tech-Conference",
     "live": "https://timbar09.github.io/Africas-Leading-Tech-Conference/",
-    "stackType": "frontend"
+    "stackType": "frontend",
+    "featured": true
   },
   {
     "title": "Todo App",
@@ -152,7 +157,8 @@
     "tech": ["React", "CSS3", "Git", "Github", "HTML5", "Terminal"],
     "code": "https://github.com/Timbar09/Todo-list-vol-2",
     "live": "https://timbar09.github.io/Todo-list-vol-2/dist/",
-    "stackType": "frontend"
+    "stackType": "frontend",
+    "featured": true
   },
   {
     "title": "Awesome books",
@@ -174,6 +180,7 @@
     "tech": ["JavaScript", "CSS3", "HTML5", "Luxon", "GitHub", "Terminal"],
     "code": "https://github.com/Timbar09/Awesome-books-vol-2",
     "live": "https://timbar09.github.io/Awesome-books-vol-2/",
-    "stackType": "frontend"
+    "stackType": "frontend",
+    "featured": false
   }
 ]
